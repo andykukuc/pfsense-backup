@@ -1,0 +1,16 @@
+{
+  "output_dir": "./backups",
+  "retain_count": 7,
+  "retain_days": 30,
+  "firewalls": [
+    {
+      "name": "pf1.example.com",
+      "host": "192.168.1.1",
+      "port": 443,
+      "username": "base64:<base64-encoded-username>",
+      "password": "base64:<base64-encoded-password>",
+      "encrypt_password": "prompt",
+      "accept_invalid_certs": true
+    }
+  ]
+}

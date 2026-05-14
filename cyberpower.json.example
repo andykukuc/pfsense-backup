@@ -1,0 +1,15 @@
+{
+  "output_dir": "./backups",
+  "retain_count": 7,
+  "retain_days": 30,
+  "devices": [
+    {
+      "name": "ups01.example.com",
+      "host": "ups01.example.com",
+      "port": 443,
+      "username": "base64:<base64-encoded-username>",
+      "password": "base64:<base64-encoded-password>",
+      "accept_invalid_certs": true
+    }
+  ]
+}
